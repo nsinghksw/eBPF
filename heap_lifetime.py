@@ -4,7 +4,7 @@
 #
 # Companion file for the paper
 #   "Investigating Memory Leaks at Runtime on Linux-Based IoT and Edge Systems
-#    with eBPF: A Tutorial and Comparison with LeakSanitizer (LSan)"
+#    with eBPF: A Tutorial and Evidence Comparison with LeakSanitizer (LSan)"
 #   N. Singh, R. Kumar, and S. Singh. DOI: 10.5281/zenodo.24718870
 #   https://doi.org/10.5281/zenodo.24718870
 # Repository: https://github.com/nsinghksw/eBPF
@@ -14,7 +14,7 @@
 heap_lifetime.py - teaching collector for observed malloc/free lifetimes.
 
 Companion source for "Investigating Memory Leaks at Runtime ... with eBPF:
-A Tutorial and Comparison with LeakSanitizer (LSan)".
+A Tutorial and Evidence Comparison with LeakSanitizer (LSan)".
 
 Three BPF handlers run in kernel context when user-space probes fire:
   malloc entry  (uprobe)    -> save requested size + user stack id per thread

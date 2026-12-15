@@ -4,7 +4,7 @@
 #
 # Companion file for the paper
 #   "Investigating Memory Leaks at Runtime on Linux-Based IoT and Edge Systems
-#    with eBPF: A Tutorial and Comparison with LeakSanitizer (LSan)"
+#    with eBPF: A Tutorial and Evidence Comparison with LeakSanitizer (LSan)"
 #   N. Singh, R. Kumar, and S. Singh. DOI: 10.5281/zenodo.24718870
 #   https://doi.org/10.5281/zenodo.24718870
 # Repository: https://github.com/nsinghksw/eBPF
