@@ -1,0 +1,28 @@
+Attaching to pid 2484, Ctrl+C to quit.
+[00:27:16] Top 10 stacks with outstanding allocations:
+[00:27:17] Top 10 stacks with outstanding allocations:
+	32 bytes in 1 allocations from stack
+		0x0000558c6ccb146c	do_indirect+0x16 [leak_fixture]
+		0x0000558c6ccb17bc	main+0x175 [leak_fixture]
+		0x00007f27a822a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f27a822a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x0000558c6ccb1295	_start+0x25 [leak_fixture]
+	48 bytes in 1 allocations from stack
+		0x0000558c6ccb147a	do_indirect+0x24 [leak_fixture]
+		0x0000558c6ccb17bc	main+0x175 [leak_fixture]
+		0x00007f27a822a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f27a822a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x0000558c6ccb1295	_start+0x25 [leak_fixture]
+[00:27:18] Top 10 stacks with outstanding allocations:
+	32 bytes in 1 allocations from stack
+		0x0000558c6ccb146c	do_indirect+0x16 [leak_fixture]
+		0x0000558c6ccb17bc	main+0x175 [leak_fixture]
+		0x00007f27a822a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f27a822a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x0000558c6ccb1295	_start+0x25 [leak_fixture]
+	48 bytes in 1 allocations from stack
+		0x0000558c6ccb147a	do_indirect+0x24 [leak_fixture]
+		0x0000558c6ccb17bc	main+0x175 [leak_fixture]
+		0x00007f27a822a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f27a822a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x0000558c6ccb1295	_start+0x25 [leak_fixture]

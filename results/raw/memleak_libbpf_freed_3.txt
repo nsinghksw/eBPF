@@ -1,0 +1,4 @@
+Attaching to pid 2517, Ctrl+C to quit.
+[0:28:42] Top 0 stacks with outstanding allocations:
+[0:28:43] Top 0 stacks with outstanding allocations:
+[0:28:44] Top 0 stacks with outstanding allocations:

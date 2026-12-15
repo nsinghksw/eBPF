@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "pid": 2372,
+    "tgid": 2372,
+    "exe": "./leak_fixture",
+    "exe_sha256": "e58c84ffc5cead8c8c2a236db5e6ccd768b80767d4764a7e58a945465c0ab012",
+    "allocator": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+    "allocator_sha256": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+    "kernel": "6.18.44-fc-v1782"
+  },
+  "min_age_ms": 0,
+  "records_scanned": 2,
+  "truncated": false,
+  "groups": [
+    {
+      "stack_id": 7153,
+      "bytes": 80,
+      "objects": 2,
+      "sizes": [
+        48,
+        32
+      ],
+      "frames": [
+        "malloc+0x0",
+        "main+0x175",
+        "__libc_start_call_main+0x7a",
+        "__libc_start_main_impl+0x8b",
+        "_start+0x25"
+      ]
+    }
+  ],
+  "health": {
+    "entry_events": 2,
+    "free_untracked": 0,
+    "pending_update_fail": 0,
+    "live_update_fail": 0,
+    "nested_calls": 0,
+    "stack_capture_fail": 0,
+    "missing_entry_state": 0,
+    "address_collision": 0,
+    "free_events": 0,
+    "live_inserts": 2
+  },
+  "status": "observations"
+}

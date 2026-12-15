@@ -1,0 +1,39 @@
+Attaching to pid 2577, Ctrl+C to quit.
+[0:31:5] Top 0 stacks with outstanding allocations:
+[0:31:6] Top 0 stacks with outstanding allocations:
+[0:31:7] Top 0 stacks with outstanding allocations:
+[0:31:8] Top 0 stacks with outstanding allocations:
+[0:31:9] Top 0 stacks with outstanding allocations:
+[0:31:10] Top 0 stacks with outstanding allocations:
+[0:31:11] Top 2 stacks with outstanding allocations:
+8392704 bytes in 1 allocations from stack
+	0 [<00007f0eaac9d5f7>] pthread_create+0x977 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	1 [<00005628a7e95560>] do_worker+0x42 [./leak_fixture]
+	2 [<00005628a7e95804>] main+0x1bd [./leak_fixture]
+	3 [<00007f0eaac2a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	4 [<00007f0eaac2a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	5 [<00005628a7e95295>] _start+0x25 [./leak_fixture]
+272 bytes in 1 allocations from stack
+	0 [<00007f0eab03259c>] _dl_allocate_tls+0x3c [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+	1 [<00007f0eaac9d6d7>] pthread_create+0xa57 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	2 [<00005628a7e95560>] do_worker+0x42 [./leak_fixture]
+	3 [<00005628a7e95804>] main+0x1bd [./leak_fixture]
+	4 [<00007f0eaac2a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	5 [<00007f0eaac2a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	6 [<00005628a7e95295>] _start+0x25 [./leak_fixture]
+[0:31:12] Top 2 stacks with outstanding allocations:
+8392704 bytes in 1 allocations from stack
+	0 [<00007f0eaac9d5f7>] pthread_create+0x977 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	1 [<00005628a7e95560>] do_worker+0x42 [./leak_fixture]
+	2 [<00005628a7e95804>] main+0x1bd [./leak_fixture]
+	3 [<00007f0eaac2a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	4 [<00007f0eaac2a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	5 [<00005628a7e95295>] _start+0x25 [./leak_fixture]
+272 bytes in 1 allocations from stack
+	0 [<00007f0eab03259c>] _dl_allocate_tls+0x3c [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+	1 [<00007f0eaac9d6d7>] pthread_create+0xa57 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	2 [<00005628a7e95560>] do_worker+0x42 [./leak_fixture]
+	3 [<00005628a7e95804>] main+0x1bd [./leak_fixture]
+	4 [<00007f0eaac2a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	5 [<00007f0eaac2a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	6 [<00005628a7e95295>] _start+0x25 [./leak_fixture]

@@ -1,0 +1,8 @@
+status: observations
+64 bytes in 1 allocations (sizes [64]) from stack 11503
+    malloc+0x0
+    main+0x151
+    __libc_start_call_main+0x7a
+    __libc_start_main_impl+0x8b
+    _start+0x25
+health: {"entry_events": 1, "free_untracked": 0, "pending_update_fail": 0, "live_update_fail": 0, "nested_calls": 0, "stack_capture_fail": 0, "missing_entry_state": 0, "address_collision": 0, "free_events": 0, "live_inserts": 1}

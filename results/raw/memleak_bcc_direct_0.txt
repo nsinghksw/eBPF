@@ -1,0 +1,16 @@
+Attaching to pid 2466, Ctrl+C to quit.
+[00:26:20] Top 10 stacks with outstanding allocations:
+[00:26:21] Top 10 stacks with outstanding allocations:
+	64 bytes in 1 allocations from stack
+		0x000055a7d9d29423	do_direct+0x16 [leak_fixture]
+		0x000055a7d9d29798	main+0x151 [leak_fixture]
+		0x00007fee2142a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007fee2142a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055a7d9d29295	_start+0x25 [leak_fixture]
+[00:26:22] Top 10 stacks with outstanding allocations:
+	64 bytes in 1 allocations from stack
+		0x000055a7d9d29423	do_direct+0x16 [leak_fixture]
+		0x000055a7d9d29798	main+0x151 [leak_fixture]
+		0x00007fee2142a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007fee2142a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055a7d9d29295	_start+0x25 [leak_fixture]

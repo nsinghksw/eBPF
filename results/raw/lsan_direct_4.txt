@@ -1,0 +1,13 @@
+
+=================================================================
+==2200==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 64 byte(s) in 1 object(s) allocated from:
+    #0 0x7f5e30e18132 in malloc ../../../../src/libsanitizer/lsan/lsan_interceptors.cpp:75
+    #1 0x559326d8a422 in do_direct ./leak_fixture.c:74
+    #2 0x559326d8a797 in main ./leak_fixture.c:147
+    #3 0x7f5e30a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f5e30a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x559326d8a294 in _start (./leak_fixture_lsan+0x1294) (BuildId: 8f8ccafca9cc9d15edd1af13dace6866b58c4e34)
+
+SUMMARY: LeakSanitizer: 64 byte(s) leaked in 1 allocation(s).

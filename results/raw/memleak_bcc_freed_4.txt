@@ -1,0 +1,4 @@
+Attaching to pid 2464, Ctrl+C to quit.
+[00:26:14] Top 10 stacks with outstanding allocations:
+[00:26:15] Top 10 stacks with outstanding allocations:
+[00:26:16] Top 10 stacks with outstanding allocations:

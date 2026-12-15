@@ -1,0 +1,11 @@
+ERROR: Unknown error -1: couldn't set RLIMIT_MEMLOCK for bpftrace. If your program is not loading, you can try "ulimit -l 8192" to fix the problem
+Attaching 4 probes...
+Counting execs for 4 s...
+
+
+
+@execs[/usr/bin/seq]: 1
+@execs[/usr/bin/sleep]: 1
+@execs[/bin/true]: 20
+@total: 22
+

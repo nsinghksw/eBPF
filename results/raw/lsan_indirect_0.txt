@@ -1,0 +1,21 @@
+
+=================================================================
+==2212==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 32 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa254e18132 in malloc ../../../../src/libsanitizer/lsan/lsan_interceptors.cpp:75
+    #1 0x5650fa67c46b in do_indirect ./leak_fixture.c:82
+    #2 0x5650fa67c7bb in main ./leak_fixture.c:148
+    #3 0x7fa254a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa254a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5650fa67c294 in _start (./leak_fixture_lsan+0x1294) (BuildId: 8f8ccafca9cc9d15edd1af13dace6866b58c4e34)
+
+Indirect leak of 48 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa254e18132 in malloc ../../../../src/libsanitizer/lsan/lsan_interceptors.cpp:75
+    #1 0x5650fa67c479 in do_indirect ./leak_fixture.c:83
+    #2 0x5650fa67c7bb in main ./leak_fixture.c:148
+    #3 0x7fa254a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa254a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5650fa67c294 in _start (./leak_fixture_lsan+0x1294) (BuildId: 8f8ccafca9cc9d15edd1af13dace6866b58c4e34)
+
+SUMMARY: LeakSanitizer: 80 byte(s) leaked in 2 allocation(s).

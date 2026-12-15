@@ -1,0 +1,16 @@
+Attaching to pid 2562, Ctrl+C to quit.
+[0:30:34] Top 0 stacks with outstanding allocations:
+[0:30:35] Top 1 stacks with outstanding allocations:
+128 bytes in 1 allocations from stack
+	0 [<000055f50689f4c8>] do_reachable+0x12 [./leak_fixture]
+	1 [<000055f50689f7e0>] main+0x199 [./leak_fixture]
+	2 [<00007f823682a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	3 [<00007f823682a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	4 [<000055f50689f295>] _start+0x25 [./leak_fixture]
+[0:30:36] Top 1 stacks with outstanding allocations:
+128 bytes in 1 allocations from stack
+	0 [<000055f50689f4c8>] do_reachable+0x12 [./leak_fixture]
+	1 [<000055f50689f7e0>] main+0x199 [./leak_fixture]
+	2 [<00007f823682a1ca>] [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	3 [<00007f823682a28b>] __libc_start_main+0x8b [/usr/lib/x86_64-linux-gnu/libc.so.6]
+	4 [<000055f50689f295>] _start+0x25 [./leak_fixture]

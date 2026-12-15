@@ -1,0 +1,50 @@
+Attaching to pid 2502, Ctrl+C to quit.
+[00:28:05] Top 10 stacks with outstanding allocations:
+[00:28:06] Top 10 stacks with outstanding allocations:
+	272 bytes in 1 allocations from stack
+		0x00007f66cce0059c	_dl_allocate_tls+0x3c [ld-linux-x86-64.so.2]
+		0x00007f66cca9d6d7	__pthread_create_2_1+0xa57 [libc.so.6]
+		0x000055cc0e6de560	do_worker+0x42 [leak_fixture]
+		0x000055cc0e6de804	main+0x1bd [leak_fixture]
+		0x00007f66cca2a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f66cca2a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055cc0e6de295	_start+0x25 [leak_fixture]
+	8392704 bytes in 1 allocations from stack
+		0x00007f66cca9d5f7	__pthread_create_2_1+0x977 [libc.so.6]
+		0x000055cc0e6de560	do_worker+0x42 [leak_fixture]
+		0x000055cc0e6de804	main+0x1bd [leak_fixture]
+		0x00007f66cca2a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f66cca2a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055cc0e6de295	_start+0x25 [leak_fixture]
+	134217728 bytes in 1 allocations from stack
+		0x00007f66ccaaa19c	alloc_new_heap+0x12c [libc.so.6]
+		0x00007f66ccaaa659	arena_get2.part.0+0x299 [libc.so.6]
+		0x00007f66ccaacf79	tcache_init.part.0+0xa9 [libc.so.6]
+		0x00007f66ccaad856	malloc+0x126 [libc.so.6]
+		0x000055cc0e6de50d	worker_main+0x22 [leak_fixture]
+		0x00007f66cca9cb64	start_thread+0x384 [libc.so.6]
+		0x00007f66ccb29e8c	__GI___clone3+0x2c [libc.so.6]
+[00:28:07] Top 10 stacks with outstanding allocations:
+	272 bytes in 1 allocations from stack
+		0x00007f66cce0059c	_dl_allocate_tls+0x3c [ld-linux-x86-64.so.2]
+		0x00007f66cca9d6d7	__pthread_create_2_1+0xa57 [libc.so.6]
+		0x000055cc0e6de560	do_worker+0x42 [leak_fixture]
+		0x000055cc0e6de804	main+0x1bd [leak_fixture]
+		0x00007f66cca2a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f66cca2a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055cc0e6de295	_start+0x25 [leak_fixture]
+	8392704 bytes in 1 allocations from stack
+		0x00007f66cca9d5f7	__pthread_create_2_1+0x977 [libc.so.6]
+		0x000055cc0e6de560	do_worker+0x42 [leak_fixture]
+		0x000055cc0e6de804	main+0x1bd [leak_fixture]
+		0x00007f66cca2a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f66cca2a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x000055cc0e6de295	_start+0x25 [leak_fixture]
+	134217728 bytes in 1 allocations from stack
+		0x00007f66ccaaa19c	alloc_new_heap+0x12c [libc.so.6]
+		0x00007f66ccaaa659	arena_get2.part.0+0x299 [libc.so.6]
+		0x00007f66ccaacf79	tcache_init.part.0+0xa9 [libc.so.6]
+		0x00007f66ccaad856	malloc+0x126 [libc.so.6]
+		0x000055cc0e6de50d	worker_main+0x22 [leak_fixture]
+		0x00007f66cca9cb64	start_thread+0x384 [libc.so.6]
+		0x00007f66ccb29e8c	__GI___clone3+0x2c [libc.so.6]

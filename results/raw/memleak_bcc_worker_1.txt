@@ -1,0 +1,34 @@
+Attaching to pid 2499, Ctrl+C to quit.
+[00:27:59] Top 10 stacks with outstanding allocations:
+[00:28:00] Top 10 stacks with outstanding allocations:
+	272 bytes in 1 allocations from stack
+		0x00007f5425a2959c	_dl_allocate_tls+0x3c [ld-linux-x86-64.so.2]
+		0x00007f542569d6d7	__pthread_create_2_1+0xa57 [libc.so.6]
+		0x00005582d70d5560	do_worker+0x42 [leak_fixture]
+		0x00005582d70d5804	main+0x1bd [leak_fixture]
+		0x00007f542562a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f542562a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x00005582d70d5295	_start+0x25 [leak_fixture]
+	8392704 bytes in 1 allocations from stack
+		0x00007f542569d5f7	__pthread_create_2_1+0x977 [libc.so.6]
+		0x00005582d70d5560	do_worker+0x42 [leak_fixture]
+		0x00005582d70d5804	main+0x1bd [leak_fixture]
+		0x00007f542562a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f542562a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x00005582d70d5295	_start+0x25 [leak_fixture]
+[00:28:01] Top 10 stacks with outstanding allocations:
+	272 bytes in 1 allocations from stack
+		0x00007f5425a2959c	_dl_allocate_tls+0x3c [ld-linux-x86-64.so.2]
+		0x00007f542569d6d7	__pthread_create_2_1+0xa57 [libc.so.6]
+		0x00005582d70d5560	do_worker+0x42 [leak_fixture]
+		0x00005582d70d5804	main+0x1bd [leak_fixture]
+		0x00007f542562a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f542562a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x00005582d70d5295	_start+0x25 [leak_fixture]
+	8392704 bytes in 1 allocations from stack
+		0x00007f542569d5f7	__pthread_create_2_1+0x977 [libc.so.6]
+		0x00005582d70d5560	do_worker+0x42 [leak_fixture]
+		0x00005582d70d5804	main+0x1bd [leak_fixture]
+		0x00007f542562a1ca	__libc_start_call_main+0x7a [libc.so.6]
+		0x00007f542562a28b	__libc_start_main_impl+0x8b [libc.so.6]
+		0x00005582d70d5295	_start+0x25 [leak_fixture]

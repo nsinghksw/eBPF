@@ -1,0 +1,2113 @@
+{
+  "environment": {
+    "kernel": "6.18.44-fc-v1782",
+    "machine": "x86_64",
+    "cpus": 2,
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "virtualization": "docker",
+    "bpf_jit_enable": "1",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "glibc": "ldd (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39",
+    "bcc_package": "0.29.1+ds-1ubuntu7",
+    "bpftrace": "bpftrace v0.20.2",
+    "libbpf_tools_memleak": "./memleak",
+    "kernel_config_kprobes": "# CONFIG_KPROBES is not set"
+  },
+  "reps": 10,
+  "bench_iters": 200000,
+  "started": "2026-12-15T00:25:09-0800",
+  "E1_lsan": {
+    "freed": [
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      }
+    ],
+    "direct": [
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 64,
+        "indirect_bytes": 0,
+        "reports": 1
+      }
+    ],
+    "indirect": [
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 32,
+        "indirect_bytes": 48,
+        "reports": 1
+      }
+    ],
+    "reachable": [
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      }
+    ],
+    "worker": [
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      }
+    ],
+    "abrupt": [
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      },
+      {
+        "exit": 0,
+        "direct_bytes": 0,
+        "indirect_bytes": 0,
+        "reports": 0
+      }
+    ],
+    "explicit": [
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      },
+      {
+        "exit": 23,
+        "direct_bytes": 128,
+        "indirect_bytes": 0,
+        "reports": 2
+      }
+    ]
+  },
+  "E2_heap_lifetime": {
+    "freed": [
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 1,
+          "live_inserts": 1
+        }
+      }
+    ],
+    "direct": [
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "sizes": [
+          64
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      }
+    ],
+    "indirect": [
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "sizes": [
+          32,
+          48
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 2,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 2
+        }
+      }
+    ],
+    "reachable": [
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "sizes": [
+          128
+        ],
+        "stack_groups": 1,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 0,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 0,
+          "live_inserts": 1
+        }
+      }
+    ],
+    "worker": [
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      },
+      {
+        "status": "observations",
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "sizes": [],
+        "stack_groups": 0,
+        "health": {
+          "entry_events": 1,
+          "free_untracked": 1,
+          "pending_update_fail": 0,
+          "live_update_fail": 0,
+          "nested_calls": 0,
+          "stack_capture_fail": 0,
+          "missing_entry_state": 0,
+          "address_collision": 0,
+          "free_events": 2,
+          "live_inserts": 1
+        }
+      }
+    ]
+  },
+  "E3_memleak": {
+    "bcc:freed": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      }
+    ],
+    "bcc:direct": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      }
+    ],
+    "bcc:indirect": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      }
+    ],
+    "bcc:reachable": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      }
+    ],
+    "bcc:worker": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 142610704,
+        "outstanding_objects": 3,
+        "stack_groups": 3,
+        "group_bytes": [
+          272,
+          8392704,
+          134217728
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      }
+    ],
+    "libbpf:freed": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 0,
+        "outstanding_objects": 0,
+        "stack_groups": 0,
+        "group_bytes": []
+      }
+    ],
+    "libbpf:direct": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 13,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 64,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          64
+        ]
+      }
+    ],
+    "libbpf:indirect": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 80,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          32,
+          48
+        ]
+      }
+    ],
+    "libbpf:reachable": [
+      {
+        "reports": 7,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 128,
+        "outstanding_objects": 1,
+        "stack_groups": 1,
+        "group_bytes": [
+          128
+        ]
+      }
+    ],
+    "libbpf:worker": [
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 3,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      },
+      {
+        "reports": 8,
+        "outstanding_bytes": 8392976,
+        "outstanding_objects": 2,
+        "stack_groups": 2,
+        "group_bytes": [
+          272,
+          8392704
+        ]
+      }
+    ]
+  },
+  "E4_late_attach": [
+    {
+      "outstanding_bytes": 0
+    },
+    {
+      "outstanding_bytes": 0
+    },
+    {
+      "outstanding_bytes": 0
+    },
+    {
+      "outstanding_bytes": 0
+    },
+    {
+      "outstanding_bytes": 0
+    }
+  ],
+  "E5_overhead": {
+    "native": {
+      "n": 10,
+      "median": 1465414.0,
+      "q1": 1386134.25,
+      "q3": 1767267.25,
+      "min": 1352122,
+      "max": 2563445,
+      "ns_per_pair_median": 7.32707,
+      "raw_ns": [
+        1407870,
+        1397072,
+        1552570,
+        1474783,
+        1353321,
+        2080954,
+        2563445,
+        1662705,
+        1352122,
+        1456045
+      ],
+      "slowdown_vs_native": 1.0
+    },
+    "lsan": {
+      "n": 10,
+      "median": 8817940.5,
+      "q1": 8718131.0,
+      "q3": 8903603.25,
+      "min": 8682243,
+      "max": 9886928,
+      "ns_per_pair_median": 44.0897025,
+      "raw_ns": [
+        8820693,
+        8815188,
+        8682243,
+        8727159,
+        8996712,
+        9886928,
+        8762876,
+        8872567,
+        8691047,
+        8856341
+      ],
+      "slowdown_vs_native": 6.017371541421059
+    },
+    "uprobe_empty": {
+      "n": 10,
+      "median": 10881432641.0,
+      "q1": 10822315861.75,
+      "q3": 11026327477.25,
+      "min": 10797624910,
+      "max": 11579502336,
+      "ns_per_pair_median": 54407.163205,
+      "raw_ns": [
+        10797624910,
+        10826125914,
+        10810885705,
+        10952497644,
+        10991469883,
+        11579502336,
+        10876537266,
+        11130900260,
+        10865331126,
+        10886328016
+      ],
+      "slowdown_vs_native": 7425.500671482598
+    },
+    "heap_lifetime": {
+      "n": 10,
+      "median": 11125461825.0,
+      "q1": 11023007481.0,
+      "q3": 11289109415.25,
+      "min": 10981585637,
+      "max": 11793771039,
+      "ns_per_pair_median": 55627.309125,
+      "raw_ns": [
+        11793771039,
+        11155916158,
+        11216998164,
+        11004091998,
+        11222275806,
+        11489610243,
+        11029312642,
+        11095007492,
+        11052462911,
+        10981585637
+      ],
+      "slowdown_vs_native": 7592.026434168091
+    },
+    "memleak_bcc": {
+      "n": 10,
+      "median": 11131988368.0,
+      "q1": 11068939119.5,
+      "q3": 11191893117.5,
+      "min": 10970997438,
+      "max": 11824549518,
+      "ns_per_pair_median": 55659.94184,
+      "raw_ns": [
+        11824549518,
+        11191638627,
+        11134401156,
+        11089837633,
+        11158127485,
+        10970997438,
+        11129575580,
+        11006243579,
+        11113639058,
+        11192656589
+      ],
+      "slowdown_vs_native": 7596.480153731301
+    },
+    "memleak_libbpf": {
+      "n": 10,
+      "median": 11057712577.5,
+      "q1": 11019177773.0,
+      "q3": 11236851666.5,
+      "min": 10963736609,
+      "max": 11885402053,
+      "ns_per_pair_median": 55288.5628875,
+      "raw_ns": [
+        11427124967,
+        11055566568,
+        11173427233,
+        11017490780,
+        11885402053,
+        11019740104,
+        11086525870,
+        10963736609,
+        11059858587,
+        11043208144
+      ],
+      "slowdown_vs_native": 7545.794278954616
+    }
+  },
+  "finished": "2026-12-15T00:41:24-0800",
+  "note": "E3 re-parsed from raw logs with a corrected report-timestamp regex (libbpf-tools prints unpadded seconds)."
+}

@@ -1,0 +1,54 @@
+#!/usr/bin/env bpftrace
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Nishant Singh <nsinghksw@gmail.com>
+ *
+ * Companion file for the paper
+ *   "Investigating Memory Leaks at Runtime on Linux-Based IoT and Edge Systems
+ *    with eBPF: A Tutorial and Comparison with LeakSanitizer (LSan)"
+ *   N. Singh, R. Kumar, and S. Singh. DOI: 10.5281/zenodo.24718870
+ *   https://doi.org/10.5281/zenodo.24718870
+ * Repository: https://github.com/nsinghksw/eBPF
+ *
+ * Licensed under the MIT License; see the LICENSE file in the repository root.
+ */
+/*
+ * process_execs.bt - bounded count of successful program executions.
+ *
+ * Companion source for "Investigating Memory Leaks at Runtime ... with eBPF:
+ * A Tutorial and Comparison with LeakSanitizer (LSan)", Section VII.
+ *
+ * Counts sched:sched_process_exec events by executed filename for a fixed
+ * window, then prints the map and exits.  The window bounds collection; the
+ * result describes activity inside that window, not a full inventory of
+ * programs on the host.
+ *
+ * Usage:  bpftrace process_execs.bt            (10 s window)
+ *         bpftrace process_execs.bt 30         (30 s window)
+ */
+
+BEGIN
+{
+	@window_s = $1 > 0 ? $1 : 10;
+	printf("Counting execs for %d s...\n", @window_s);
+}
+
+tracepoint:sched:sched_process_exec
+{
+	@execs[str(args->filename)] = count();
+	@total = count();
+}
+
+interval:s:1
+{
+	@elapsed++;
+	if (@elapsed >= @window_s) {
+		exit();
+	}
+}
+
+END
+{
+	clear(@elapsed);
+	clear(@window_s);
+}
