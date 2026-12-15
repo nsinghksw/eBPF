@@ -4,7 +4,7 @@ Companion source code, fixtures, and measurement data for the paper:
 
 > N. Singh, R. Kumar, and S. Singh, "Investigating Memory Leaks at Runtime on Linux-Based IoT and Edge Systems with eBPF: A Tutorial and Evidence Comparison with LeakSanitizer (LSan)," preprint, 2026. DOI: [10.5281/zenodo.24718870](https://doi.org/10.5281/zenodo.24718870)
 
-- **Paper (PDF):** [Using_eBPF_Runtime_Memory_Leak_Detection.pdf](https://zenodo.org/records/24718870/files/Using_eBPF_Runtime_Memory_Leak_Detection.pdf?download=1)
+- **Paper (PDF):** available from the Zenodo record, https://doi.org/10.5281/zenodo.24718870
 - **Zenodo record:** https://zenodo.org/records/24718870
 - **Repository:** https://github.com/nsinghksw/eBPF
 
