@@ -1,0 +1,24 @@
+1797326920: Warning: Unable to drop privileges to 'mosquitto' because this user does not exist. Trying 'nobody' instead.
+
+=================================================================
+==6110==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 4 byte(s) in 1 object(s) allocated from:
+    #0 0x7fe20e018132 in malloc ../../../../src/libsanitizer/lsan/lsan_interceptors.cpp:75
+    #1 0x56271ad76cbd in mosquitto__malloc ../lib/memory_mosq.c:93
+    #2 0x56271ad7960b in packet__alloc ../lib/packet_mosq.c:76
+    #3 0x56271ad8670b in send__connack ./lsan2.0.16/src/send_connack.c:95
+    #4 0x56271ad726f6 in connect__on_authorised ./lsan2.0.16/src/handle_connect.c:318
+    #5 0x56271ad736ca in handle__connect ./lsan2.0.16/src/handle_connect.c:949
+    #6 0x56271ad8045c in handle__packet ./lsan2.0.16/src/read_handle.c:64
+    #7 0x56271ad79b49 in packet__read ../lib/packet_mosq.c:566
+    #8 0x56271ad77877 in loop_handle_reads_writes ./lsan2.0.16/src/mux_epoll.c:295
+    #9 0x56271ad77877 in mux_epoll__handle ./lsan2.0.16/src/mux_epoll.c:207
+    #10 0x56271ad77211 in mux__handle ./lsan2.0.16/src/mux.c:76
+    #11 0x56271ad767cb in mosquitto_main_loop ./lsan2.0.16/src/loop.c:205
+    #12 0x56271ad64a99 in main ./lsan2.0.16/src/mosquitto.c:576
+    #13 0x7fe20dc2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #14 0x7fe20dc2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #15 0x56271ad63e84 in _start (./lsan2.0.16/src/mosquitto+0x3e84) (BuildId: 76b69e68e1d95cd7adb0dc5675d5aaf48da27228)
+
+SUMMARY: LeakSanitizer: 4 byte(s) leaked in 1 allocation(s).

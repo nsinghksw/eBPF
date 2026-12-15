@@ -1,0 +1,144 @@
+{
+  "environment": {
+    "kernel": "6.18.44-fc-v1782",
+    "machine": "x86_64",
+    "cpus": 2,
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "glibc": "ldd (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39",
+    "bcc_package": "0.29.1+ds-1ubuntu7",
+    "mosquitto_vulnerable": "2.0.15",
+    "mosquitto_fixed": "2.0.16",
+    "cve": "CVE-2023-28366"
+  },
+  "count": 30000,
+  "reps": 3,
+  "started": "2026-12-15T01:26:21-0800",
+  "heap": {
+    "2.0.15": [
+      {
+        "before_kb": 2900,
+        "during_kb": 11128,
+        "delta_kb": 8228,
+        "n": 30000
+      },
+      {
+        "before_kb": 2916,
+        "during_kb": 11352,
+        "delta_kb": 8436,
+        "n": 30000
+      },
+      {
+        "before_kb": 2904,
+        "during_kb": 9864,
+        "delta_kb": 6960,
+        "n": 30000
+      }
+    ],
+    "2.0.16": [
+      {
+        "before_kb": 2908,
+        "during_kb": 2912,
+        "delta_kb": 4,
+        "n": 30000
+      },
+      {
+        "before_kb": 2908,
+        "during_kb": 2908,
+        "delta_kb": 0,
+        "n": 30000
+      },
+      {
+        "before_kb": 2864,
+        "during_kb": 2868,
+        "delta_kb": 4,
+        "n": 30000
+      }
+    ]
+  },
+  "memleak": {
+    "2.0.15": [
+      {
+        "outstanding_bytes": 4776411,
+        "stack_groups": 5,
+        "top_frame": "0x000055e783870a36\tmosquitto__malloc+0x2d [mosquitto]",
+        "n": 30000
+      },
+      {
+        "outstanding_bytes": 4805988,
+        "stack_groups": 5,
+        "top_frame": "0x0000558ec9afda36\tmosquitto__malloc+0x2d [mosquitto]",
+        "n": 30000
+      },
+      {
+        "outstanding_bytes": 4562776,
+        "stack_groups": 5,
+        "top_frame": "0x000055e8659a4a36\tmosquitto__malloc+0x2d [mosquitto]",
+        "n": 30000
+      }
+    ],
+    "2.0.16": [
+      {
+        "outstanding_bytes": 560,
+        "stack_groups": 5,
+        "top_frame": "0x000055ea8b15ac23\tmosquitto__calloc+0x2d [mosquitto]",
+        "n": 30000
+      },
+      {
+        "outstanding_bytes": 560,
+        "stack_groups": 5,
+        "top_frame": "0x000055f93ec1dc23\tmosquitto__calloc+0x2d [mosquitto]",
+        "n": 30000
+      },
+      {
+        "outstanding_bytes": 560,
+        "stack_groups": 5,
+        "top_frame": "0x0000561ee1e87c23\tmosquitto__calloc+0x2d [mosquitto]",
+        "n": 30000
+      }
+    ]
+  },
+  "lsan": {
+    "2.0.15": [
+      {
+        "summary_bytes": 0,
+        "direct": 0,
+        "indirect": 0,
+        "n": 30000
+      },
+      {
+        "summary_bytes": 0,
+        "direct": 0,
+        "indirect": 0,
+        "n": 30000
+      },
+      {
+        "summary_bytes": 0,
+        "direct": 0,
+        "indirect": 0,
+        "n": 30000
+      }
+    ],
+    "2.0.16": [
+      {
+        "summary_bytes": 4,
+        "direct": 4,
+        "indirect": 0,
+        "n": 30000
+      },
+      {
+        "summary_bytes": 4,
+        "direct": 4,
+        "indirect": 0,
+        "n": 30000
+      },
+      {
+        "summary_bytes": 4,
+        "direct": 4,
+        "indirect": 0,
+        "n": 30000
+      }
+    ]
+  },
+  "finished": "2026-12-15T01:28:53-0800"
+}

@@ -8,6 +8,11 @@ Companion source code, fixtures, and measurement data for the paper:
 - **Zenodo record:** https://zenodo.org/records/24718870
 - **Repository:** https://github.com/nsinghksw/eBPF
 
+## Contents
+
+- Root: the teaching collector, fixture, and controlled-allocation experiment (fixture study).
+- [`mosquitto-cve/`](mosquitto-cve/): a real IoT service case study reproducing **CVE-2023-28366** in the Eclipse Mosquitto MQTT broker and comparing eBPF `memleak` with LeakSanitizer on it.
+
 | File | What it is | Paper section |
 |---|---|---|
 | `heap_lifetime.py` | Teaching collector: three BPF handlers (malloc entry/return, free entry) plus a Python/BCC controller with health counters. Listing 1 is an excerpt of this file. | IV-B, IV-C, VI-E |
